@@ -1,0 +1,1 @@
+© Copyright 2015 - Made by [corentinfardeau](https://github.com/Corentinfardeau/) & [fcordillot](https://github.com/fcordillot/) with &hearts;
